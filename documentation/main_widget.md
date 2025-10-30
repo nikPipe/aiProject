@@ -1,4 +1,4 @@
-# Project Requirements
+# First Main Widget Documentation
 
 ## Functional Requirements
 1. Collapsible sidebar (300px ↔ 80px)
